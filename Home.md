@@ -1,6 +1,7 @@
 
 ## 1.- Summary
 
+* * * 
 ## 2.- Overview
 
 The padding oracle attack is a spectacular attack because it allows to decrypt a message that has been intercepted if the message was encrypted using CBC mode. 
@@ -28,7 +29,7 @@ There are several operating modes for block encryption, such as Cipher Block Cha
 ### 3.2- Cipher Block Chaining (CBC)
 In CBC mode, each block of plaintext is XORed with the previous ciphertext block before being encrypted. This way, each ciphertext block depends on all plaintext blocks processed up to that point. To make each message unique, an initialization vector must be used in the first block. 
 
-![CBC Mode](images/cbc.png)
+![CBC Mode](https://github.com/flast101/padding-oracle-attack-explained/blob/master/images/cbc.png)
 
 CBC has been the most commonly used mode of operation. Its main drawbacks are that encryption is sequential (i.e., it cannot be parallelized), and that the message must be **padded** to a multiple of the cipher block size.
 
@@ -43,10 +44,10 @@ Decrypting with the incorrect IV causes the first block of plaintext to be corru
 
 
 
-## 4.2- Ask the Oracle
+### 4.2- Ask the Oracle
 
 
 
-## 4.3- CBC mode vulnerability
+### 4.3- CBC mode vulnerability
 
 
