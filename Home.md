@@ -28,7 +28,7 @@ There are several operating modes for block encryption, such as Cipher Block Cha
 ### 3.2- Cipher Block Chaining (CBC)
 In CBC mode, each block of plaintext is XORed with the previous ciphertext block before being encrypted. This way, each ciphertext block depends on all plaintext blocks processed up to that point. To make each message unique, an initialization vector must be used in the first block. 
 
-![ff66e6cede2dfa0e05b998567dfd7c8a.png](:/aafbbb11a2e14e2d92c39356c9403f73)
+![CBC Mode](images/cbc.png)
 
 CBC has been the most commonly used mode of operation. Its main drawbacks are that encryption is sequential (i.e., it cannot be parallelized), and that the message must be **padded** to a multiple of the cipher block size.
 
